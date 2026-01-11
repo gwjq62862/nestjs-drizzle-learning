@@ -8,6 +8,13 @@
       "when": 1768029554380,
       "tag": "0000_slippery_iron_patriot",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1768055030827,
+      "tag": "0001_needy_sentry",
+      "breakpoints": true
     }
   ]
 }

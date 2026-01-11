@@ -6,7 +6,7 @@ import { serial } from "drizzle-orm/pg-core";
 import { pgTable } from "drizzle-orm/pg-core";
 
 
-export const users = pgTable('users', {
+export const users = pgTable('user', {
     id: serial('id').primaryKey().notNull(),
     name: text('name').notNull(),
     email: text('email').notNull().unique(),
