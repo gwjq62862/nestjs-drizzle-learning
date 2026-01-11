@@ -11,3 +11,7 @@ export const profileInfo = pgTable("profile_info", {
     userId: integer("user_id").notNull().references(() => users.id).unique(),
     metadata: jsonb('metadata'),
 })
+
+export const profileInfoRelations = relations(profileInfo, ({ one }) => ({
+    user: one(users, { fields: [profileInfo.userId], references: [users.id] }),
+}));
